@@ -1,0 +1,35 @@
+
+
+*******************************************************************************
+Fri May  8 12:25:02 2026
+
+
+FIT:    data read from ARG1 u 1:2:3:4 xyerrors
+        format = x:z:sx:s
+        #datapoints = 25
+function used for fitting: f(x)
+	f(x)=a*(cos(x-b))**2+c
+fitted parameters initialized with current variable values
+
+   4 2.2537617616e+01  -3.36e-01  6.07e-03    6.569309e+01  -4.795794e+01   1.255257e+01
+
+After 4 iterations the fit converged.
+final sum of squares of residuals : 22.5376
+rel. change during last iteration : -3.35997e-06
+
+degrees of freedom    (FIT_NDF)                        : 22
+rms of residuals      (FIT_STDFIT) = sqrt(WSSR/ndf)    : 1.01214
+variance of residuals (reduced chisquare) = WSSR/ndf   : 1.02444
+p-value of the Chisq distribution (FIT_P)              : 0.428219
+
+Final set of parameters            Asymptotic Standard Error
+=======================            ==========================
+a               = 65.6931          +/- 0.3214       (0.4893%)
+b               = -47.9579         +/- 0.2136       (0.4454%)
+c               = 12.5526          +/- 0.2482       (1.977%)
+
+correlation matrix of the fit parameters:
+                a      b      c      
+a               1.000 
+b              -0.308  1.000 
+c              -0.838  0.485  1.000 

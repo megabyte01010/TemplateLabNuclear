@@ -1,0 +1,24 @@
+% !TeX program=lualatex
+% !TeX encoding=utf8
+% !TeX spellcheck=uk_UA
+
+\input{preamble.tex}%Підключення всіх бібліотек
+\input{style.tex}%Стилі графічних елементів
+\input{commands.tex}%Користувацькі команди
+
+%\pgfplotstableread{"data/TwoPolDisrapted.dat"}{\TwoPolDisrapted}%Створення необхідних таблиць
+
+\input{cmdcommands.tex}% Тут здійснюються всі виклики командного рядка
+
+%\pgfplotstableread{"fitscript/TwoPolDisraptedPar.txt"}{\TwoPolDisraptedPar}% Створення таблиці абкосимаційних даних
+
+\begin{document}
+	\newcommand{\MyNumber}{}%{Номер лабоораторної}
+	\newcommand{\MyTitle}{}%{Назва Лобораторної}
+	\input{title/title.tex}
+	\pgfkeys{/pgf/fpu, /pgf/fpu/output format=fixed}%Якщо порядки значення та похибки дуже відрізняються, то варто додавати ці ключі, також якщо не вмикати ці ключі, то значення можуть вивестися з помилками
+	$\printwitherror{0.000143094820}{0.2233}$
+	
+	\section{Висновки}
+	\pgfkeys{/pgf/fpu=false}%Якщо будуть проблеми з tikz, то тереба вимкнути fpu перед графікою а потім знову ввімкнути за потреби
+\end{document}
